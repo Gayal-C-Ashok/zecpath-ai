@@ -1,0 +1,17 @@
+Control Systems Maintenance Engineer 
+Experience: 3–8 years 
+Salary (India): ₹6 LPA – ₹12 LPA 
+Job Description: 
+Ensures reliability and performance of control systems including DCS, SCADA, and 
+instrumentation-integrated systems. 
+Key Responsibilities: 
+• Maintain and troubleshoot control systems (DCS/SCADA)  
+• Monitor system performance and stability  
+• Perform system backups and updates  
+• Ensure accurate process control and data acquisition  
+• Support system integration and upgrades  
+Required Skills: 
+• Knowledge of DCS, SCADA, and control architectures  
+• Process control understanding  
+• Troubleshooting and diagnostics  
+• Communication with instrumentation and operations teams 

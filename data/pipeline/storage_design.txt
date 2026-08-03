@@ -1,0 +1,108 @@
+# AI Data Pipeline & Storage Design
+
+## 1. Overview and Documentation (Task 7)
+The AI Data Pipeline for the Zecpath AI Job Portal is designed to process unstructured Job Description (JD) and Resume text into structured, actionable JSON data. This structured data facilitates seamless AI-driven matching and candidate scoring. 
+
+The lifecycle of the AI data begins with document ingestion into the `raw_data` stage. As it passes through various parsing modules, it is enriched and stored in specific output formats inside the `processed_data` directory. Finally, it reaches the `combined_output` stage where a comprehensive profile (for a job or a candidate) is generated. All stages enforce strict JSON schemas and metadata tracking (including document IDs and processing timestamps) to ensure data integrity and traceability.
+
+## 2. Pipeline Lifecycle Diagram
+
+[ Uploaded JD / Resume (.txt/.pdf) ]
+         |
+         v
+[ Raw Data Storage (data/raw_data) ]
+         |
+         +--> [ Section Segmenter ] ---> (data/processed_data/segmented)
+         |
+         +--> [ JD/Resume Parser ] ----> (data/processed_data/jd_outputs)
+         |
+         +--> [ Skill Extractor ] -----> (data/processed_data/skills)
+         |
+         +--> [ Experience Parser ] ---> (data/processed_data/experience)
+         |
+         v
+[ Pipeline Orchestrator (pipeline.py) ]
+         |
+         v
+[ Combined JSON Output (data/processed_data/combined) ]
+         |
+         v
+[ Scoring / ATS Engine (Future Steps) ]
+
+
+## 3. Storage Formats and JSON Schemas
+
+### 3.1 Metadata Standard
+All JSON outputs include a standard metadata block:
+```json
+{
+  "metadata": {
+    "document_id": "string",
+    "document_type": "JD | Resume",
+    "processed_timestamp": "ISO8601 DateTime",
+    "parser_version": "1.0"
+  }
+}
+```
+
+### 3.2 JD Parsed Schema (Task 6)
+```json
+{
+  "job_id": "string",
+  "role_name": "string",
+  "minimum_years_experience": "integer",
+  "education_preferences": ["string"],
+  "required_skills": ["string"],
+  "raw_text_length": "integer"
+}
+```
+
+### 3.3 Segmented Schema (Task 8)
+```json
+{
+  "job_id": "string",
+  "sections": {
+    "overview": "string",
+    "responsibilities": "string",
+    "requirements": "string",
+    "education": "string",
+    "skills": "string"
+  }
+}
+```
+
+### 3.4 Skills Schema (Task 9)
+```json
+{
+  "job_id": "string",
+  "extracted_skills": [
+    {
+      "skill": "string",
+      "confidence": "float (0.0 to 1.0)"
+    }
+  ]
+}
+```
+
+### 3.5 Experience Schema (Task 10)
+```json
+{
+  "job_id": "string",
+  "experience_details": {
+    "minimum_years": "integer",
+    "mentioned_roles": ["string"],
+    "relevance_score": "float (0.0 to 1.0)"
+  }
+}
+```
+
+### 3.6 Combined Final Schema
+```json
+{
+  "metadata": { /* Standard Metadata */ },
+  "basic_info": { /* JD Parsed Schema */ },
+  "sections": { /* Segmented Schema */ },
+  "skills_analysis": { /* Skills Schema */ },
+  "experience_analysis": { /* Experience Schema */ }
+}
+```

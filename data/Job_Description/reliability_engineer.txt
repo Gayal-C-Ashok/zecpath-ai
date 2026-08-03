@@ -1,0 +1,17 @@
+Reliability Engineer 
+Experience: 4–10 years 
+Salary (India): ₹8 LPA – ₹18 LPA 
+Job Description: 
+Focuses on improving equipment reliability, reducing failures, and increasing overall system 
+availability. 
+Key Responsibilities: 
+• Analyze equipment failure data and trends  
+• Perform root cause analysis (RCA) and implement solutions  
+• Develop reliability strategies and maintenance plans  
+• Improve Mean Time Between Failures (MTBF)  
+• Collaborate with maintenance and operations teams  
+Required Skills: 
+• Reliability engineering concepts (MTBF, MTTR)  
+• Data analysis and statistical tools  
+• Failure analysis techniques (FMEA, RCA)  
+• Knowledge of maintenance systems  

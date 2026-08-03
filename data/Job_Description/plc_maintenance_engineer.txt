@@ -1,0 +1,17 @@
+PLC Maintenance Engineer 
+Experience: 2–6 years 
+Salary (India): ₹4.5 LPA – ₹9.5 LPA 
+Job Description: 
+Handles maintenance, troubleshooting, and minor programming of Programmable Logic 
+Controllers (PLC) used in automation systems. 
+Key Responsibilities: 
+• Diagnose and troubleshoot PLC-related issues  
+• Modify and maintain PLC programs (as required)  
+• Ensure smooth functioning of automated systems  
+• Coordinate with production and automation teams  
+• Maintain PLC documentation and backups  
+Required Skills: 
+• Knowledge of PLC platforms (Siemens, Allen-Bradley, etc.)  
+• Basic programming and debugging skills  
+• Understanding of industrial automation systems  
+• Electrical and control panel knowledge 
