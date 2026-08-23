@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "document_id": "electrical_maintenance_engineer_el.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:14.801809Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "electrical_maintenance_engineer_el.txt",
+        "role_name": "Electrical Maintenance Engineer El",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Plc",
+            "Electrical"
+        ],
+        "raw_text_length": 547
+    },
+    "sections": {
+        "overview": "Electrical Maintenance Engineer (Entry\nLevel)\nExperience: 0\u20132 years\nSalary (India): \u20b92.5 LPA \u2013 \u20b95.5 LPA\nJob Description:\nResponsible for maintaining electrical systems and ensuring uninterrupted power supply and\nequipment operation.",
+        "key_responsibilities": "\u2022 Maintain electrical panels and wiring systems\n\u2022 Troubleshoot electrical faults\n\u2022 Perform preventive electrical maintenance\n\u2022 Ensure compliance with electrical safety standards\nRequired Skills:\n\u2022 Knowledge of electrical circuits and systems\n\u2022 Basic PLC knowledge (preferred)\n\u2022 Troubleshooting and analytical skills"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Plc",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Electrical Wiring",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 0.8
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Ctrical Maintenance Engineer Entry\nLevel \nExpe"
+        ],
+        "relevance_score": 0.8
+    }
+}

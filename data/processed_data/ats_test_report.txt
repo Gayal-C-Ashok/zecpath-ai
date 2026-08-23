@@ -1,0 +1,7 @@
+ZECPATH ATS - SYSTEM TEST REPORT
+============================================
+Total Candidates Evaluated: 7
+Precision: 85.7%
+Recall: 100.0%
+Accuracy: 100.0%
+No mismatches detected.

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "t1",
+    "category": "fundamentals",
+    "difficulty": "easy",
+    "role": "general",
+    "question": "Explain the difference between a list and a tuple."
+  },
+  {
+    "id": "t2",
+    "category": "design",
+    "difficulty": "medium",
+    "role": "MERN",
+    "question": "How would you design a scalable React component architecture?"
+  },
+  {
+    "id": "t3",
+    "category": "scenario",
+    "difficulty": "hard",
+    "role": "DevOps",
+    "question": "How would you design a resilient deployment pipeline for a microservice app?"
+  }
+]

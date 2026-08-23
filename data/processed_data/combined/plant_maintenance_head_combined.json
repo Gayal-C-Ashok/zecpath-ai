@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "document_id": "plant_maintenance_head.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.238232Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "plant_maintenance_head.txt",
+        "role_name": "Plant Maintenance Head",
+        "minimum_years_experience": 0,
+        "education_preferences": [],
+        "required_skills": [],
+        "raw_text_length": 0
+    },
+    "sections": {},
+    "skills_analysis": {
+        "extracted_skills": []
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [],
+        "relevance_score": 0.2
+    }
+}

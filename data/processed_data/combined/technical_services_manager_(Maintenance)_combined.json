@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "document_id": "technical_services_manager_(Maintenance).txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.496016Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "technical_services_manager_(Maintenance).txt",
+        "role_name": "Technical Services Manager (Maintenance)",
+        "minimum_years_experience": 0,
+        "education_preferences": [],
+        "required_skills": [],
+        "raw_text_length": 0
+    },
+    "sections": {},
+    "skills_analysis": {
+        "extracted_skills": []
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [],
+        "relevance_score": 0.2
+    }
+}

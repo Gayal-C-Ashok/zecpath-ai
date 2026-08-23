@@ -1,0 +1,20 @@
+[
+  {
+    "id": "mc1",
+    "type": "coding",
+    "prompt": "Write a function to reverse a string.",
+    "weight": 1.0
+  },
+  {
+    "id": "mc2",
+    "type": "debugging",
+    "prompt": "Fix the provided bug in a JSON parser.",
+    "weight": 1.0
+  },
+  {
+    "id": "mc3",
+    "type": "file",
+    "prompt": "Process a CSV file and return totals.",
+    "weight": 1.0
+  }
+]

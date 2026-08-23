@@ -1,0 +1,43 @@
+{
+    "metadata": {
+        "document_id": "reliability_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.399470Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "reliability_engineer.txt",
+        "role_name": "Reliability Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance"
+        ],
+        "raw_text_length": 626
+    },
+    "sections": {
+        "overview": "Reliability Engineer\nExperience: 4\u201310 years\nSalary (India): \u20b98 LPA \u2013 \u20b918 LPA\nJob Description:\nFocuses on improving equipment reliability, reducing failures, and increasing overall system\navailability.",
+        "key_responsibilities": "\u2022 Analyze equipment failure data and trends\n\u2022 Perform root cause analysis (RCA) and implement solutions\n\u2022 Develop reliability strategies and maintenance plans\n\u2022 Improve Mean Time Between Failures (MTBF)\n\u2022 Collaborate with maintenance and operations teams\nRequired Skills:\n\u2022 Reliability engineering concepts (MTBF, MTTR)\n\u2022 Data analysis and statistical tools\n\u2022 Failure analysis techniques (FMEA, RCA)\n\u2022 Knowledge of maintenance systems"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Data Analysis",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 0.8
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Reliability Engineer \nExperience  Y"
+        ],
+        "relevance_score": 0.8
+    }
+}

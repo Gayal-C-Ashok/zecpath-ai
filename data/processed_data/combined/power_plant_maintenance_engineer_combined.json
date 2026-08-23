@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "document_id": "power_plant_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.333075Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "power_plant_maintenance_engineer.txt",
+        "role_name": "Power Plant Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting"
+        ],
+        "raw_text_length": 652
+    },
+    "sections": {
+        "overview": "Power Plant Maintenance Engineer\nExperience: 3\u20138 years\nSalary (India): \u20b95 LPA \u2013 \u20b912 LPA\nJob Description:\nResponsible for maintaining power generation equipment such as turbines, boilers,\ngenerators, and auxiliary systems.",
+        "key_responsibilities": "\u2022 Maintain and troubleshoot power plant equipment\n\u2022 Ensure continuous power generation with minimal downtime\n\u2022 Perform preventive and shutdown maintenance\n\u2022 Monitor system performance and efficiency\n\u2022 Ensure compliance with regulatory standards\nRequired Skills:\n\u2022 Knowledge of thermal, hydro, or renewable systems\n\u2022 Turbine and boiler maintenance expertise\n\u2022 Safety and regulatory compliance\n\u2022 Analytical and troubleshooting skills"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 0.8
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "R Plant Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

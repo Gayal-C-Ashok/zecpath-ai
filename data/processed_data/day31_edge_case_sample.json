@@ -1,0 +1,5 @@
+{
+  "action": "retry",
+  "message": "Could you repeat that? The audio quality was unclear.",
+  "retry": true
+}

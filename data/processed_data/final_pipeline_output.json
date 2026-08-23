@@ -1,0 +1,29 @@
+{
+  "pipeline_version": "1.0.0",
+  "reference_job": {
+    "filename": "maintenance_engineer.txt",
+    "role": "Maintenance Engineer",
+    "skills": ["Maintenance", "Engineering"],
+    "required_degree": "B.TECH",
+    "min_experience_years": 0
+  },
+  "total_candidates": 1,
+  "ranking_summary": {
+    "shortlist": 0,
+    "review": 0,
+    "reject": 1
+  },
+  "thresholds": {
+    "shortlist": 75.0,
+    "review": 60.0
+  },
+  "ranked_candidates": [],
+  "all_scores": [
+    {
+      "id": "senior_maintenance_engineer.txt",
+      "name": "Senior Maintenance Engineer",
+      "score": 50.0,
+      "normalized": 50.0
+    }
+  ]
+}

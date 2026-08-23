@@ -1,0 +1,39 @@
+{
+    "metadata": {
+        "document_id": "pump_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.366458Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "pump_maintenance_engineer.txt",
+        "role_name": "Pump Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Mechanical"
+        ],
+        "raw_text_length": 587
+    },
+    "sections": {
+        "overview": "Pump Maintenance Engineer\nExperience: 2\u20136 years\nSalary (India): \u20b94 LPA \u2013 \u20b98.5 LPA\nJob Description:\nSpecializes in maintenance and performance optimization of various types of pumps used in\nindustrial applications.",
+        "key_responsibilities": "\u2022 Inspect, maintain, and repair pumps\n\u2022 Diagnose issues such as cavitation, leakage, and vibration\n\u2022 Perform alignment and sealing maintenance\n\u2022 Monitor pump performance and efficiency\n\u2022 Maintain maintenance records\nRequired Skills:\n\u2022 Knowledge of centrifugal and positive displacement pumps\n\u2022 Mechanical troubleshooting\n\u2022 Seal and bearing maintenance\n\u2022 Alignment techniques"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Pump Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

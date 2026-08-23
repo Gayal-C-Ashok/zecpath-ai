@@ -1,0 +1,51 @@
+{
+    "metadata": {
+        "document_id": "mechanical_maintenance_engineer_el.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.168979Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "mechanical_maintenance_engineer_el.txt",
+        "role_name": "Mechanical Maintenance Engineer El",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Mechanical",
+            "Pneumatics",
+            "Hydraulics",
+            "Preventive Maintenance"
+        ],
+        "raw_text_length": 497
+    },
+    "sections": {
+        "overview": "Mechanical Maintenance Engineer\n(Entry-Level)\nExperience: 0\u20132 years\nSalary (India): \u20b92.5 LPA \u2013 \u20b95 LPA\nJob Description:\nHandles maintenance of mechanical systems such as pumps, compressors, conveyors, and\nrotating equipment.",
+        "key_responsibilities": "\u2022 Perform mechanical maintenance and repairs\n\u2022 Diagnose mechanical faults\n\u2022 Conduct preventive maintenance\n\u2022 Ensure proper lubrication and alignment\nRequired Skills:\n\u2022 Knowledge of mechanical components\n\u2022 Understanding of hydraulics and pneumatics\n\u2022 Problem-solving skills"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Pneumatics",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Hydraulics",
+                "confidence": 1.0
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Hanical Maintenance Engineer \nEntrylevel \nExp"
+        ],
+        "relevance_score": 0.8
+    }
+}

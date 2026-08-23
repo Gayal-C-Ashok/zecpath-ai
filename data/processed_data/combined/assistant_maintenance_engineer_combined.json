@@ -1,0 +1,43 @@
+{
+    "metadata": {
+        "document_id": "assistant_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:14.641681Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "assistant_maintenance_engineer.txt",
+        "role_name": "Assistant Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance"
+        ],
+        "raw_text_length": 542
+    },
+    "sections": {
+        "overview": "Assistant Maintenance Engineer\nExperience: 1\u20133 years\nSalary (India): \u20b93 LPA \u2013 \u20b96 LPA\nJob Description:\nSupports maintenance teams in executing maintenance plans and improving equipment\nefficiency.",
+        "key_responsibilities": "\u2022 Assist in maintenance planning and scheduling\n\u2022 Handle minor breakdowns independently\n\u2022 Coordinate with production teams\n\u2022 Monitor machine performance and report issues\n\u2022 Ensure compliance with safety standards\nRequired Skills:\n\u2022 Preventive and corrective maintenance knowledge\n\u2022 Problem-solving ability\n\u2022 Communication and coordination skills"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Communication",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 0.8
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Sistant Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

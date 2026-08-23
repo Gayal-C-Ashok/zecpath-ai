@@ -1,0 +1,48 @@
+{
+    "metadata": {
+        "document_id": "rotating_equipment_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.448962Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "rotating_equipment_maintenance_engineer.txt",
+        "role_name": "Rotating Equipment Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting"
+        ],
+        "raw_text_length": 726
+    },
+    "sections": {
+        "overview": "Rotating Equipment Maintenance\nEngineer\nExperience: 3\u20138 years\nSalary (India): \u20b96 LPA \u2013 \u20b914 LPA\nJob Description:\nResponsible for maintenance of rotating machinery such as pumps, compressors, turbines,\nmotors, and fans to ensure high reliability and performance.",
+        "key_responsibilities": "\u2022 Perform maintenance and troubleshooting of rotating equipment\n\u2022 Conduct vibration analysis and condition monitoring\n\u2022 Execute alignment, balancing, and lubrication activities\n\u2022 Analyze failures and implement corrective actions\n\u2022 Support shutdown and turnaround maintenance\nRequired Skills:\n\u2022 Strong knowledge of rotating machinery\n\u2022 Vibration analysis and predictive maintenance\n\u2022 Root cause analysis (RCA)\n\u2022 Understanding of bearings, seals, and lubrication systems"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Predictive Maintenance",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 0.8
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Ipment Maintenance \nEngineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

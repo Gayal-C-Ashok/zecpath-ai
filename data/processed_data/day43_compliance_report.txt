@@ -1,0 +1,6 @@
+Compliance Readiness Report
+==========================
+- Consent: Required before recording.
+- Fairness: Protected attributes excluded from scoring.
+- Explainability: Score breakdowns available.
+- Retention: 6 months for transcripts, 2 years for decisions.

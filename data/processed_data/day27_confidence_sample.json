@@ -1,0 +1,13 @@
+{
+  "hesitation_markers": [
+    "um",
+    "i think"
+  ],
+  "word_count": 11,
+  "sentiment": "neutral",
+  "confidence_score": 70.0,
+  "behavioral_indicators": {
+    "hesitant": true,
+    "short_response": false
+  }
+}

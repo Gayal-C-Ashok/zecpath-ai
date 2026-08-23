@@ -1,0 +1,71 @@
+{
+  "cleaned_transcript": "i have five years of plc experience and i can work in bengaluru.",
+  "eligibility": {
+    "decision": "Eligible",
+    "reason": "Meets minimum ATS score and experience requirements.",
+    "details": {
+      "ats_score_ok": true,
+      "skills_match": true,
+      "experience_ok": true,
+      "location_ok": true
+    }
+  },
+  "scoring": {
+    "total_score": 82.5,
+    "breakdown": [
+      {
+        "question_id": "q1",
+        "clarity": 62.0,
+        "relevance": 100.0,
+        "completeness": 74.0,
+        "consistency": 100.0,
+        "weight": 0.8,
+        "weighted_score": 83.2
+      },
+      {
+        "question_id": "q2",
+        "clarity": 62.0,
+        "relevance": 100.0,
+        "completeness": 74.0,
+        "consistency": 100.0,
+        "weight": 0.2,
+        "weighted_score": 83.2
+      }
+    ]
+  },
+  "classifications": [
+    {
+      "intent": "skill",
+      "entities": {
+        "years": 5,
+        "skill": "Plc"
+      },
+      "is_off_topic": false,
+      "answer_structure": "valid"
+    },
+    {
+      "intent": "location",
+      "entities": {
+        "location": "i can work in bengaluru."
+      },
+      "is_off_topic": false,
+      "answer_structure": "valid"
+    }
+  ],
+  "average_confidence": 70.0,
+  "report": {
+    "status": "Proceed",
+    "decision": "Eligible",
+    "total_score": 82.5,
+    "confidence_score": 70.0,
+    "summary": "Candidate eligible with a screening score of 82.5 and confidence 70.0."
+  },
+  "conversation_flow": {
+    "status": "in_progress",
+    "question": {
+      "id": "q1",
+      "category": "experience"
+    },
+    "question_number": 1
+  }
+}

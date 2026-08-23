@@ -1,0 +1,40 @@
+{
+    "metadata": {
+        "document_id": "plant_maintenance_trainee.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.272088Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "plant_maintenance_trainee.txt",
+        "role_name": "Plant Maintenance Trainee",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Preventive Maintenance"
+        ],
+        "raw_text_length": 458
+    },
+    "sections": {
+        "overview": "Plant Maintenance Trainee\nExperience: 0\u20131 year\nSalary (India): \u20b91.8 LPA \u2013 \u20b93.2 LPA\nJob Description:\nWorks in manufacturing plants to learn end-to-end maintenance operations and plant systems.",
+        "key_responsibilities": "\u2022 Assist in plant equipment maintenance\n\u2022 Learn plant operations and utilities systems\n\u2022 Support breakdown and preventive maintenance\n\u2022 Maintain reports and logs\nRequired Skills:\n\u2022 Basic plant machinery knowledge\n\u2022 Willingness to work in shifts\n\u2022 Learning mindset"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 1.0
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Plant Maintenance Trainee \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

@@ -1,0 +1,6 @@
+AI Screening Final Report
+========================
+Accuracy: 0.84
+False positives: 2
+False negatives: 1
+Recommendations: Add adaptive follow-ups and multilingual support.

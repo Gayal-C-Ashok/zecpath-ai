@@ -1,0 +1,43 @@
+{
+    "metadata": {
+        "document_id": "industrial_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:14.946441Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "industrial_maintenance_engineer.txt",
+        "role_name": "Industrial Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance"
+        ],
+        "raw_text_length": 482
+    },
+    "sections": {
+        "overview": "Industrial Maintenance Engineer\nExperience: 3\u20137 years\nSalary (India): \u20b95 LPA \u2013 \u20b910 LPA\nJob Description:\nFocuses on maintaining industrial machinery and improving operational efficiency.",
+        "key_responsibilities": "\u2022 Manage maintenance of production equipment\n\u2022 Improve machine reliability and uptime\n\u2022 Analyze failure trends and implement improvements\n\u2022 Coordinate with production teams\nRequired Skills:\n\u2022 Industrial systems knowledge\n\u2022 Maintenance strategy understanding\n\u2022 Data analysis and problem-solving"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Data Analysis",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 0.8
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Ustrial Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

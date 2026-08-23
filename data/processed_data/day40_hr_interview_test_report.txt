@@ -1,0 +1,6 @@
+HR Interview Test Report
+=======================
+Precision: 1.0
+Recall: 0.75
+Correlation: 0.98
+Recommendations: Reduce penalty on hesitation and increase weighting for evidence-based answers.

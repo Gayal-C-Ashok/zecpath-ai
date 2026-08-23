@@ -1,0 +1,50 @@
+{
+    "metadata": {
+        "document_id": "manufacturing_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.114944Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "manufacturing_maintenance_engineer.txt",
+        "role_name": "Manufacturing Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Plc",
+            "Electrical"
+        ],
+        "raw_text_length": 646
+    },
+    "sections": {
+        "overview": "Manufacturing Maintenance Engineer\nExperience: 2\u20136 years\nSalary (India): \u20b94 LPA \u2013 \u20b99 LPA\nJob Description:\nResponsible for maintaining production machinery and ensuring uninterrupted manufacturing\noperations.",
+        "key_responsibilities": "\u2022 Perform preventive and breakdown maintenance of production equipment\n\u2022 Minimize downtime and improve machine efficiency (OEE)\n\u2022 Support continuous improvement initiatives\n\u2022 Coordinate with production and quality teams\n\u2022 Maintain maintenance records and reports\nRequired Skills:\n\u2022 Knowledge of manufacturing equipment and processes\n\u2022 Troubleshooting and problem-solving\n\u2022 Lean manufacturing basics (preferred)\n\u2022 Basic PLC/electrical knowledge"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Plc",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 0.8
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Cturing Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

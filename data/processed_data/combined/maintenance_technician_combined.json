@@ -1,0 +1,45 @@
+{
+    "metadata": {
+        "document_id": "maintenance_technician.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.084718Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "maintenance_technician.txt",
+        "role_name": "Maintenance Technician",
+        "minimum_years_experience": 0,
+        "education_preferences": [],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Electrical",
+            "Mechanical"
+        ],
+        "raw_text_length": 515
+    },
+    "sections": {
+        "overview": "Maintenance Technician (Engineering\nTrack)\nExperience: 0\u20133 years\nSalary (India): \u20b92 LPA \u2013 \u20b94.5 LPA\nJob Description:\nExecutes hands-on maintenance tasks and supports engineers in equipment repair and\nservicing.",
+        "key_responsibilities": "\u2022 Perform equipment maintenance and repairs\n\u2022 Assist in installation and commissioning\n\u2022 Conduct routine checks and inspections\n\u2022 Follow safety and maintenance procedures\nRequired Skills:\n\u2022 Technical skills in tools and machinery\n\u2022 Basic electrical/mechanical troubleshooting\n\u2022 Practical hands-on ability"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 0.8
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Tenance Technician Engineering \nTrack \nExperie",
+            "Maintenance Technician Engineering \nTrack"
+        ],
+        "relevance_score": 0.8
+    }
+}

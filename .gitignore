@@ -1,8 +1,9 @@
 venv/
 __pycache__/
+*.pyc
 .env
 *.log
-*.pyc
-data/raw_data/*
-data/processed_data/*
+data/raw_data/
 .DS_Store
+*.pdf
+portfolio/*.zip

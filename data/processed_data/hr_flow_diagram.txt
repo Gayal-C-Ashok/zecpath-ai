@@ -1,0 +1,4 @@
+Introduction -> Core HR Questions -> Role-specific Evaluation -> Closing
+     |                  |                      |                     |
+     v                  v                      v                     v
+Self-intro        Career journey         Teamwork / culture       Availability

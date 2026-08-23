@@ -1,0 +1,42 @@
+{
+    "metadata": {
+        "document_id": "after_sales_serviceengineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:14.594668Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "after_sales_serviceengineer.txt",
+        "role_name": "After Sales Serviceengineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting"
+        ],
+        "raw_text_length": 611
+    },
+    "sections": {
+        "overview": "After-Sales Service Engineer\nExperience: 2\u20136 years\nSalary (India): \u20b94 LPA \u2013 \u20b99 LPA (plus incentives/bonuses)\nJob Description:\nProvides post-sales support, maintenance, and customer service to ensure long-term product\nperformance and client satisfaction.",
+        "key_responsibilities": "\u2022 Provide maintenance and service after product delivery\n\u2022 Handle customer complaints and technical issues\n\u2022 Conduct regular service visits\n\u2022 Maintain customer relationships\n\u2022 Ensure service quality and satisfaction\nRequired Skills:\n\u2022 Customer service and relationship management\n\u2022 Technical troubleshooting\n\u2022 Communication skills\n\u2022 Time and service management"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Communication",
+                "confidence": 1.0
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Aftersales Service Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

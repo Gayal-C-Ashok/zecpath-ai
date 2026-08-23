@@ -1,0 +1,28 @@
+{
+  "candidate": {
+    "id": "C001",
+    "name": "Ravi Sharma",
+    "skills": ["PLC", "SCADA", "Preventive Maintenance", "Root Cause Analysis", "Hydraulics"],
+    "experience_years": 5,
+    "degree": "B.TECH"
+  },
+  "job": {
+    "title": "Maintenance Engineer",
+    "skills": ["PLC", "SCADA", "CMMS", "Root Cause Analysis", "Mechanical Systems", "Hydraulics"],
+    "min_experience_years": 4,
+    "required_degree": "B.TECH"
+  },
+  "ats_result": {
+    "skill_match_score": 83.33,
+    "experience_relevance_score": 100.0,
+    "education_alignment_score": 100.0,
+    "semantic_similarity_score": 72.5,
+    "weights_used": {
+      "skill_match": 0.4,
+      "experience_relevance": 0.25,
+      "education_alignment": 0.15,
+      "semantic_similarity": 0.2
+    },
+    "final_ats_score": 89.17
+  }
+}

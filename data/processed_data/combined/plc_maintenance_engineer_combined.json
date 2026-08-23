@@ -1,0 +1,46 @@
+{
+    "metadata": {
+        "document_id": "plc_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.305014Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "plc_maintenance_engineer.txt",
+        "role_name": "Plc Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Plc",
+            "Electrical"
+        ],
+        "raw_text_length": 664
+    },
+    "sections": {
+        "overview": "PLC Maintenance Engineer\nExperience: 2\u20136 years\nSalary (India): \u20b94.5 LPA \u2013 \u20b99.5 LPA\nJob Description:\nHandles maintenance, troubleshooting, and minor programming of Programmable Logic\nControllers (PLC) used in automation systems.",
+        "key_responsibilities": "\u2022 Diagnose and troubleshoot PLC-related issues\n\u2022 Modify and maintain PLC programs (as required)\n\u2022 Ensure smooth functioning of automated systems\n\u2022 Coordinate with production and automation teams\n\u2022 Maintain PLC documentation and backups\nRequired Skills:\n\u2022 Knowledge of PLC platforms (Siemens, Allen-Bradley, etc.)\n\u2022 Basic programming and debugging skills\n\u2022 Understanding of industrial automation systems\n\u2022 Electrical and control panel knowledge"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Plc",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Plc Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

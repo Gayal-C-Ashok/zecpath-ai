@@ -1,0 +1,63 @@
+{
+    "metadata": {
+        "document_id": "automation_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:14.674930Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "automation_maintenance_engineer.txt",
+        "role_name": "Automation Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Plc",
+            "Scada",
+            "Preventive Maintenance"
+        ],
+        "raw_text_length": 661
+    },
+    "sections": {
+        "overview": "Automation Maintenance Engineer\nExperience: 3\u20137 years\nSalary (India): \u20b95.5 LPA \u2013 \u20b911 LPA\nJob Description:\nResponsible for maintaining automated production systems, robotics, and integrated control\nsystems to ensure seamless operations.",
+        "key_responsibilities": "\u2022 Maintain automated machinery and control systems\n\u2022 Troubleshoot automation and integration issues\n\u2022 Perform preventive maintenance on automation systems\n\u2022 Support system upgrades and improvements\n\u2022 Work with cross-functional teams to optimize performance\nRequired Skills:\n\u2022 Knowledge of automation systems and robotics\n\u2022 PLC, SCADA, and HMI understanding\n\u2022 Troubleshooting and analytical skills\n\u2022 Basic programming knowledge"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Plc",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Scada",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Robotics",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Autocad",
+                "confidence": 0.7
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Omation Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

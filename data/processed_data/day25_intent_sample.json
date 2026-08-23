@@ -1,0 +1,27 @@
+[
+  {
+    "intent": "skill",
+    "entities": {
+      "years": 5,
+      "skill": "Python"
+    },
+    "is_off_topic": false,
+    "answer_structure": "valid"
+  },
+  {
+    "intent": "salary",
+    "entities": {
+      "salary": 12
+    },
+    "is_off_topic": false,
+    "answer_structure": "valid"
+  },
+  {
+    "intent": "location",
+    "entities": {
+      "location": "i can work in bengaluru."
+    },
+    "is_off_topic": false,
+    "answer_structure": "valid"
+  }
+]

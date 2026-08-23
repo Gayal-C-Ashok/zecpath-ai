@@ -1,0 +1,45 @@
+{
+    "metadata": {
+        "document_id": "electrical_systems_maintenance _engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:14.839309Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "electrical_systems_maintenance _engineer.txt",
+        "role_name": "Electrical Systems Maintenance  Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Electrical"
+        ],
+        "raw_text_length": 767
+    },
+    "sections": {
+        "overview": "Electrical Systems Maintenance\nEngineer\nExperience: 3\u20137 years\nSalary (India): \u20b95 LPA \u2013 \u20b910 LPA\nJob Description:\nResponsible for maintaining and ensuring reliability of electrical systems including power\ndistribution, motors, transformers, and control panels in industrial environments.",
+        "key_responsibilities": "\u2022 Maintain electrical distribution systems and panels\n\u2022 Troubleshoot faults in motors, drives, and circuits\n\u2022 Perform preventive and corrective maintenance\n\u2022 Ensure compliance with electrical safety standards\n\u2022 Monitor system performance and reduce downtime\nRequired Skills:\n\u2022 Strong knowledge of electrical systems and components\n\u2022 Experience with motors, transformers, and switchgear\n\u2022 Electrical troubleshooting and diagnostics\n\u2022 Understanding of safety standards and regulations"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Electrical Wiring",
+                "confidence": 1.0
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Ystems Maintenance \nEngineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

@@ -1,0 +1,104 @@
+{
+  "thresholds_used": {
+    "shortlist": 75.0,
+    "review": 60.0
+  },
+  "ranked_candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "C005",
+      "candidate_name": "Nina Patel",
+      "final_ats_score": 88.9,
+      "disposition": "Shortlist",
+      "score_breakdown": {
+        "skill_match": 95,
+        "experience": 90,
+        "education": 100,
+        "semantic": 72
+      }
+    },
+    {
+      "rank": 2,
+      "candidate_id": "C001",
+      "candidate_name": "Ravi Sharma",
+      "final_ats_score": 82.4,
+      "disposition": "Shortlist",
+      "score_breakdown": {
+        "skill_match": 90,
+        "experience": 80,
+        "education": 100,
+        "semantic": 60
+      }
+    },
+    {
+      "rank": 3,
+      "candidate_id": "C007",
+      "candidate_name": "Sara Khan",
+      "final_ats_score": 76.8,
+      "disposition": "Shortlist",
+      "score_breakdown": {
+        "skill_match": 75,
+        "experience": 78,
+        "education": 85,
+        "semantic": 70
+      }
+    },
+    {
+      "rank": 4,
+      "candidate_id": "C002",
+      "candidate_name": "Priya Menon",
+      "final_ats_score": 74.1,
+      "disposition": "Review",
+      "score_breakdown": {
+        "skill_match": 70,
+        "experience": 72,
+        "education": 85,
+        "semantic": 68
+      }
+    },
+    {
+      "rank": 5,
+      "candidate_id": "C003",
+      "candidate_name": "Sanjay Gupta",
+      "final_ats_score": 65.5,
+      "disposition": "Review",
+      "score_breakdown": {
+        "skill_match": 60,
+        "experience": 65,
+        "education": 75,
+        "semantic": 55
+      }
+    },
+    {
+      "rank": 6,
+      "candidate_id": "C004",
+      "candidate_name": "Ali Raza",
+      "final_ats_score": 55.0,
+      "disposition": "Reject",
+      "score_breakdown": {
+        "skill_match": 45,
+        "experience": 60,
+        "education": 60,
+        "semantic": 50
+      }
+    },
+    {
+      "rank": 7,
+      "candidate_id": "C006",
+      "candidate_name": "John Mathew",
+      "final_ats_score": 40.0,
+      "disposition": "Reject",
+      "score_breakdown": {
+        "skill_match": 30,
+        "experience": 40,
+        "education": 60,
+        "semantic": 35
+      }
+    }
+  ],
+  "summary": {
+    "shortlist": 3,
+    "review": 2,
+    "reject": 2
+  }
+}

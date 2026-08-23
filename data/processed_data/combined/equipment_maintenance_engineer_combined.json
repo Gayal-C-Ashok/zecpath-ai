@@ -1,0 +1,43 @@
+{
+    "metadata": {
+        "document_id": "equipment_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:14.863982Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "equipment_maintenance_engineer.txt",
+        "role_name": "Equipment Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Preventive Maintenance"
+        ],
+        "raw_text_length": 413
+    },
+    "sections": {
+        "overview": "Equipment Maintenance Engineer\nExperience: 2\u20136 years\nSalary (India): \u20b94 LPA \u2013 \u20b99 LPA\nJob Description:\nFocuses on maintenance of specific equipment to ensure optimal performance.",
+        "key_responsibilities": "\u2022 Maintain and repair equipment\n\u2022 Monitor performance and efficiency\n\u2022 Conduct preventive maintenance\n\u2022 Maintain equipment documentation\nRequired Skills:\n\u2022 Equipment-specific knowledge\n\u2022 Troubleshooting skills\n\u2022 Maintenance planning"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Uipment Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

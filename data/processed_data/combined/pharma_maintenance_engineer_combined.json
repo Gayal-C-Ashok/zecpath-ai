@@ -1,0 +1,45 @@
+{
+    "metadata": {
+        "document_id": "pharma_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.230360Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "pharma_maintenance_engineer.txt",
+        "role_name": "Pharma Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Hvac",
+            "Preventive Maintenance"
+        ],
+        "raw_text_length": 627
+    },
+    "sections": {
+        "overview": "Pharma Maintenance Engineer\nExperience: 2\u20136 years\nSalary (India): \u20b94.5 LPA \u2013 \u20b910 LPA\nJob Description:\nResponsible for maintaining equipment used in pharmaceutical manufacturing while ensuring\ncompliance with regulatory standards.",
+        "key_responsibilities": "\u2022 Maintain production and packaging equipment\n\u2022 Ensure compliance with GMP and validation requirements\n\u2022 Perform preventive maintenance and calibration\n\u2022 Maintain documentation and audit readiness\n\u2022 Support cleanroom and HVAC systems\nRequired Skills:\n\u2022 Knowledge of pharmaceutical equipment\n\u2022 Understanding of GMP, FDA guidelines\n\u2022 Documentation and compliance skills\n\u2022 HVAC and utilities knowledge"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Hvac",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 1.0
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Pharma Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

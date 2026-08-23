@@ -1,0 +1,43 @@
+{
+    "masked_text_preview": "Name: [NAME_REDACTED]: [EMAIL_REDACTED]\nPhone: [PHONE_REDACTED]\nAddress: [ADDRESS_REDACTED], Bengaluru\nSkills: PLC, SCADA, Preventive Maintenance\nExperience: 5 years in industrial maintenance.",
+    "original_skills": [
+        "PLC",
+        "SCADA",
+        "Preventive Maintenance",
+        "Hydraulics",
+        "Pneumatics",
+        "RCA",
+        "CMMS",
+        "ISO 9001",
+        "Lubrication",
+        "Electrical Systems"
+    ],
+    "dampened_skills": [
+        "PLC",
+        "SCADA",
+        "Preventive Maintenance",
+        "Hydraulics",
+        "Pneumatics",
+        "RCA"
+    ],
+    "raw_scores": [
+        82.4,
+        74.1,
+        65.5,
+        55.0,
+        88.9
+    ],
+    "normalized_scores": [
+        80.83,
+        56.34,
+        30.97,
+        0.0,
+        100.0
+    ],
+    "bias_report": {
+        "average_score_delta": 1.18,
+        "tolerance": 5.0,
+        "flagged_indices": [],
+        "bias_risk": "LOW"
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "metadata": {
+        "document_id": "maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.030658Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "maintenance_engineer.txt",
+        "role_name": "Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Electrical",
+            "Mechanical"
+        ],
+        "raw_text_length": 566
+    },
+    "sections": {
+        "overview": "Maintenance Engineer\nExperience: 2\u20135 years\nSalary (India): \u20b94 LPA \u2013 \u20b98 LPA\nJob Description:\nResponsible for overall maintenance of equipment and systems to ensure smooth operations\nand minimal downtime.",
+        "key_responsibilities": "\u2022 Plan and execute preventive and corrective maintenance\n\u2022 Troubleshoot equipment failures\n\u2022 Monitor equipment performance and efficiency\n\u2022 Maintain maintenance records and reports\n\u2022 Ensure compliance with safety standards\nRequired Skills:\n\u2022 Strong troubleshooting ability\n\u2022 Knowledge of mechanical and electrical systems\n\u2022 Maintenance planning and documentation"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Electrical Wiring",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 0.8
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

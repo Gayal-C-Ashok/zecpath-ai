@@ -1,0 +1,27 @@
+{
+  "question_bank": [
+    {
+      "id": "q_intro",
+      "category": "Self-introduction",
+      "text": "Can you introduce yourself and your professional background?",
+      "role_type": "general",
+      "weight": 1.0
+    },
+    {
+      "id": "q_career",
+      "category": "Career journey",
+      "text": "Can you walk me through your career journey and major milestones?",
+      "role_type": "general",
+      "weight": 1.0
+    }
+  ],
+  "state": {
+    "question_id": null,
+    "response_capture": "",
+    "follow_up_eligibility": false,
+    "conversation_phase": "Introduction",
+    "questions_asked": [],
+    "follow_up_attempts": {}
+  },
+  "flow": "Introduction -> Core HR Questions -> Role-specific Evaluation -> Closing"
+}

@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "document_id": "electrical_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:14.779155Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "electrical_maintenance_engineer.txt",
+        "role_name": "Electrical Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Plc",
+            "Electrical",
+            "Preventive Maintenance"
+        ],
+        "raw_text_length": 477
+    },
+    "sections": {
+        "overview": "Electrical Maintenance Engineer\nExperience: 2\u20136 years\nSalary (India): \u20b94.5 LPA \u2013 \u20b99.5 LPA\nJob Description:\nEnsures reliability of electrical systems and uninterrupted operation of equipment.",
+        "key_responsibilities": "\u2022 Maintain electrical panels, motors, and circuits\n\u2022 Troubleshoot electrical faults\n\u2022 Conduct preventive maintenance\n\u2022 Ensure compliance with electrical safety standards\nRequired Skills:\n\u2022 Electrical system diagnostics\n\u2022 PLC basics (preferred)\n\u2022 Knowledge of power distribution systems"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Plc",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Electrical Wiring",
+                "confidence": 1.0
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Ctrical Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

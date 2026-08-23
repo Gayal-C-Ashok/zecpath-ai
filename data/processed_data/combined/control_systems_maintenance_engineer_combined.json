@@ -1,0 +1,53 @@
+{
+    "metadata": {
+        "document_id": "control_systems_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:14.747197Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "control_systems_maintenance_engineer.txt",
+        "role_name": "Control Systems Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Scada"
+        ],
+        "raw_text_length": 649
+    },
+    "sections": {
+        "overview": "Control Systems Maintenance Engineer\nExperience: 3\u20138 years\nSalary (India): \u20b96 LPA \u2013 \u20b912 LPA\nJob Description:\nEnsures reliability and performance of control systems including DCS, SCADA, and\ninstrumentation-integrated systems.",
+        "key_responsibilities": "\u2022 Maintain and troubleshoot control systems (DCS/SCADA)\n\u2022 Monitor system performance and stability\n\u2022 Perform system backups and updates\n\u2022 Ensure accurate process control and data acquisition\n\u2022 Support system integration and upgrades\nRequired Skills:\n\u2022 Knowledge of DCS, SCADA, and control architectures\n\u2022 Process control understanding\n\u2022 Troubleshooting and diagnostics\n\u2022 Communication with instrumentation and operations teams"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Scada",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Communication",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Autocad",
+                "confidence": 0.8
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Systems Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

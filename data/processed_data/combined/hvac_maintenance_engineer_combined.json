@@ -1,0 +1,50 @@
+{
+    "metadata": {
+        "document_id": "hvac_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:14.924379Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "hvac_maintenance_engineer.txt",
+        "role_name": "Hvac Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting",
+            "Hvac",
+            "Preventive Maintenance"
+        ],
+        "raw_text_length": 581
+    },
+    "sections": {
+        "overview": "HVAC Maintenance Engineer\nExperience: 2\u20136 years\nSalary (India): \u20b94 LPA \u2013 \u20b99 LPA\nJob Description:\nResponsible for maintenance of heating, ventilation, and air conditioning systems in\nindustrial, commercial, or residential facilities.",
+        "key_responsibilities": "\u2022 Maintain HVAC systems including chillers, AHUs, and cooling towers\n\u2022 Diagnose and repair HVAC faults\n\u2022 Perform preventive maintenance\n\u2022 Monitor system efficiency and energy usage\n\u2022 Ensure indoor air quality standards\nRequired Skills:\n\u2022 HVAC system knowledge\n\u2022 Refrigeration cycle understanding\n\u2022 Troubleshooting skills\n\u2022 Energy efficiency concepts"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Hvac",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Hvac Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

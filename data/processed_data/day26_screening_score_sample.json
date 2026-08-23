@@ -1,0 +1,23 @@
+{
+  "total_score": 82.5,
+  "breakdown": [
+    {
+      "question_id": "q1",
+      "clarity": 62.0,
+      "relevance": 100.0,
+      "completeness": 74.0,
+      "consistency": 100.0,
+      "weight": 0.8,
+      "weighted_score": 83.2
+    },
+    {
+      "question_id": "q2",
+      "clarity": 62.0,
+      "relevance": 100.0,
+      "completeness": 74.0,
+      "consistency": 100.0,
+      "weight": 0.2,
+      "weighted_score": 83.2
+    }
+  ]
+}

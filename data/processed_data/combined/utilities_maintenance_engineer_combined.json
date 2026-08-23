@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "document_id": "utilities_maintenance_engineer.txt",
+        "document_type": "JD",
+        "processed_timestamp": "2026-08-03T08:40:15.543205Z",
+        "parser_version": "1.0"
+    },
+    "basic_info": {
+        "job_id": "utilities_maintenance_engineer.txt",
+        "role_name": "Utilities Maintenance Engineer",
+        "minimum_years_experience": 0,
+        "education_preferences": [
+            "Master's Degree"
+        ],
+        "required_skills": [
+            "Maintenance",
+            "Troubleshooting"
+        ],
+        "raw_text_length": 462
+    },
+    "sections": {
+        "overview": "Utilities Maintenance Engineer\nExperience: 3\u20137 years\nSalary (India): \u20b95 LPA \u2013 \u20b910 LPA\nJob Description:\nResponsible for maintaining utility systems such as boilers, chillers, compressors, and power\nsystems.",
+        "key_responsibilities": "\u2022 Maintain utility equipment\n\u2022 Ensure continuous supply of utilities\n\u2022 Monitor energy usage and efficiency\n\u2022 Troubleshoot utility system failures\nRequired Skills:\n\u2022 Knowledge of utility systems\n\u2022 Energy management basics\n\u2022 Troubleshooting and monitoring"
+    },
+    "skills_analysis": {
+        "extracted_skills": [
+            {
+                "skill": "Troubleshooting",
+                "confidence": 1.0
+            },
+            {
+                "skill": "Preventive Maintenance",
+                "confidence": 0.7
+            }
+        ]
+    },
+    "experience_analysis": {
+        "minimum_years": 0,
+        "mentioned_roles": [
+            "Ilities Maintenance Engineer \nExperience  Ye"
+        ],
+        "relevance_score": 0.8
+    }
+}

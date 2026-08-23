@@ -1,0 +1,34 @@
+{
+  "profile": {
+    "ats_score": 82,
+    "skills": ["PLC", "SCADA"],
+    "experience_years": 5,
+    "location": "Bengaluru"
+  },
+  "job": {
+    "required_skills": ["PLC", "SCADA"],
+    "min_experience_years": 4,
+    "max_experience_years": 8,
+    "location_constraints": ["Bengaluru"],
+    "minimum_ats_score": 75
+  },
+  "summary": {
+    "architecture": [
+      "Eligibility engine",
+      "Question bank",
+      "Transcript cleaning",
+      "Intent classification",
+      "Answer scoring",
+      "Confidence analysis",
+      "Report generation",
+      "Conversation flow"
+    ],
+    "api_design": {
+      "start_call": {"method": "POST", "path": "/screening/start"},
+      "get_transcript": {"method": "GET", "path": "/screening/{session_id}/transcript"},
+      "get_report": {"method": "GET", "path": "/screening/{session_id}/report"}
+    },
+    "notes": "The end-to-end screening flow uses mock data and rule-based logic for local simulation."
+  },
+  "status": "demo_complete"
+}
